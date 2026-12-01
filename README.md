@@ -15,7 +15,7 @@ Me Chamo João Felipe sou estudante de engenharia de software.
 <h3 align="left">Connect with me!</h3>
 
 [![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:joao.felipe99@iclou.com)
-[![Instagram](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.instagram.com/_jfelipe_17?knvt=MWFlMzBoMmQ5bWZndA%3D%3D&utm_source=qr)
+[![Instagram](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=Instagram&logoColor=FF00F6&color:FFF)](https://www.instagram.com/_jfelipe_17?knvt=MWFlMzBoMmQ5bWZndA%3D%3D&utm_source=qr)
 
 <h3 align="left">My Stack ~</h3>
 
