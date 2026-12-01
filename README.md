@@ -6,7 +6,7 @@
 
 #
 
-Me chamo João Felipe sou natural de Londrina PR, moro em Jataizinho PR, Sou Estudante de Engenharia de Software | Desenvolvedor em evolução.
+Me chamo João Felipe sou natural de Londrina PR e atualmente moro em Jataizinho PR, Sou Estudante de Engenharia de Software | Desenvolvedor em evolução.
 
 Explorando tecnologias, criando soluções e transformando ideias em código.
 
