@@ -6,7 +6,12 @@
 
 #
 
-Me Chamo João Felipe sou estudante de engenharia de software.
+Estudante de Engenharia de Software | Desenvolvedor em evolução.
+
+Explorando tecnologias, criando soluções e transformando ideias em código.
+
+🌐 BUILD THE FUTURE. CODE THE UNKNOWN.
+
 
 #
 
