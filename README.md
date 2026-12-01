@@ -14,11 +14,9 @@ Me Chamo João Felipe sou estudante de engenharia de software.
 
 <h3 align="left">Connect with me!</h3>
 
-#
 
-joao.felipe99@icloud.com
-
-#
+[![Instagram](https://www.instagram.com/_jfelipe_17?knvt=MWFlMzBoMmQ5bWZndA%3D%3D&utm_source=qr)
+[![E-mail](joao.felipe99@icloud.com)
 
 <h3 align="left">My Stack ~</h3>
 
