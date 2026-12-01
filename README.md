@@ -4,13 +4,11 @@
   </a>
 </div>
 
-/>
 #
 
 Me Chamo João Felipe sou estudante de engenharia de software.
 
 #
-/>
 
 <img align="right" alt="Edgerunners" height="190px" src="https://raw.githubusercontent.com/Jfznn/Jfznn/main/edgerunners%20(3).gif">
 
