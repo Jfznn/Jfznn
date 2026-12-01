@@ -14,11 +14,9 @@ Me Chamo João Felipe sou estudante de engenharia de software.
 
 <h3 align="left">Connect with me!</h3>
 
-[![E-mail]
 #
 
 Joao.felipe99@icloud.com
-
 
 #
 
