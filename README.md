@@ -6,7 +6,7 @@
 
 #
 
-Estudante de Engenharia de Software | Desenvolvedor em evolução.
+Me chamo João Felipe e sou Estudante de Engenharia de Software | Desenvolvedor em evolução.
 
 Explorando tecnologias, criando soluções e transformando ideias em código.
 
