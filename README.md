@@ -17,7 +17,7 @@ Explorando tecnologias, criando soluções e transformando ideias em código.
 
 #
 
-<img align="right" alt="Edgerunners" height="190px" src="https://raw.githubusercontent.com/Jfznn/Jfznn/main/edgerunners%20(3).gif">
+<img align="right" alt="Edgerunners" height="190" src="https://raw.githubusercontent.com/Jfznn/Jfznn/main/edgerunners%20%283%29.gif" />
 
 <h3 align="left">Connect with me!</h3>
 
@@ -25,80 +25,24 @@ Explorando tecnologias, criando soluções e transformando ideias em código.
 
 <h3 align="left">My Stack ~</h3>
 
-
-<img
-    align="left"
-    alt="Python"
-    title="Python"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-/>
-
-<img
-    align="left"
-    alt="JavaScript"
-    title="JavaScript"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-/>
-
-<img
-    align="left"
-    alt="HTML"
-    title="HTML"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
-/>
-
-<img
-    align="left"
-    alt="CSS"
-    title="CSS"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-/>
-<img
-    align="left"
-    alt="Github"
-    title="GitHub"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
-/>
-
-<img
-    align="left"
-    alt="Git"
-    title="Git"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
-/>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="30" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="30" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML" width="30" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS" width="30" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" width="30" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="30" />
+</p>
 
 <br/>
 <br/>
 
 <h3 align="left">GitHub Stats</h3>
 
-<p>
-  <img
-    align="left"
-    alt="GitHub Stats"
-    height="200"
-    style="padding-right: 10px;"
-    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=jfznn&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
-  />
+<p align="left">
+  <img height="200" src="https://github-readme-stats.vercel.app/api?username=Jfznn&amp;show_icons=true&amp;locale=pt-br&amp;include_all_commits=true&amp;bg_color=000000&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;border_color=ffffff" alt="GitHub Stats" />
 
-  <img
-    align="left"
-    alt="GitHub Stats"
-    height="200"
-    src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=Jfznn&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff"
-  />
+  <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jfznn&amp;layout=compact&amp;custom_title=Stack&amp;langs_count=8&amp;bg_color=000000&amp;title_color=ffffff&amp;text_color=ffffff&amp;border_color=ffffff" alt="Top Languages" />
 </p>
 
 <picture align="center">
