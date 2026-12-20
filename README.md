@@ -35,12 +35,11 @@ Explorando tecnologias, criando soluções e transformando ideias em código.
 </p>
 
 <br/>
-<br/>
 
 <h3 align="left">GitHub Stats</h3>
 
 <p align="left">
-  <img height="200" src="https://github-readme-stats.vercel.app/api?username=Jfznn&amp;show_icons=true&amp;locale=pt-br&amp;include_all_commits=true&amp;bg_color=000000&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;border_color=ffffff" alt="GitHub Stats" />
+ <img width="45%" src="https://github-readme-stats.vercel.app/api?username=Jfznn&amp;custom_title=My%20GitHub%20Statistics&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=000000&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;border_color=ffffff" alt="GitHub Stats" />
 
   <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jfznn&amp;layout=compact&amp;custom_title=Stack&amp;langs_count=8&amp;bg_color=000000&amp;title_color=ffffff&amp;text_color=ffffff&amp;border_color=ffffff" alt="Top Languages" />
 </p>
